@@ -38,6 +38,10 @@
       "url": "https://linktr.ee/almphy"
     },
     {
+      "name": "Anger",
+      "role": "Drifter Critical"
+    },
+    {
       "name": "Alyxa Mutt Studio",
       "role": "Rem Gloat",
       "url": "https://www.instagram.com/alyxamuttstudio"
@@ -88,9 +92,19 @@
       "url": "https://x.com/BinkusTheThird"
     },
     {
+      "name": "boiledkettles",
+      "role": "Seven Neutral",
+      "url": "https://www.instagram.com/boiledkettles/"
+    },
+    {
       "name": "Bruntta",
       "role": "Yamato Character Select",
       "url": "https://x.com/wildbruntta"
+    },
+    {
+      "name": "brusheteer",
+      "role": "Victor Gloat",
+      "url": "https://www.instagram.com/brusheteer/"
     },
     {
       "name": "canem",
@@ -223,6 +237,11 @@
       "url": "https://gdprimart.carrd.co/"
     },
     {
+      "name": "GGabe",
+      "role": "Sinclair Critical",
+      "url": "https://www.youtube.com/@ggabeFTW"
+    },
+    {
       "name": "gojoslefttoe",
       "role": "Venator Neutral",
       "url": "https://x.com/gojoslefttoe1"
@@ -275,6 +294,11 @@
       "name": "kingknightt",
       "role": "Victor Critical",
       "url": "https://www.tumblr.com/kingknightt"
+    },
+    {
+      "name": "Kirachune",
+      "role": "Mina Gloat",
+      "url": "https://twitter.com/kirachune"
     },
     {
       "name": "kousomii",
@@ -367,6 +391,10 @@
       "url": "https://linktr.ee/michellelightfoot"
     },
     {
+      "name": "_mmmmmmicrowave_",
+      "role": "Bebop Critical"
+    },
+    {
       "name": "Mick.bat",
       "role": "Silver(Werewolf) Neutral",
       "url": "https://x.com/maydotbat"
@@ -395,6 +423,11 @@
       "name": "nacz",
       "role": "Apollo Neutral",
       "url": "https://x.com/eversweetmoon"
+    },
+    {
+      "name": "naila",
+      "role": "Mina Critical",
+      "url": "https://x.com/naila_022"
     },
     {
       "name": "nekuroo",
@@ -615,19 +648,14 @@
     "normal/spectre.png",
     "normal/engineer.png",
     "normal/synth.png",
-    "normal/gigawatt.png",
     "normal/hornet.png",
     "normal/kali.png",
     "normal/yamato.png",
     "critical/fencer.png",
-    "critical/bebop.png",
     "critical/nano.png",
-    "critical/drifter.png",
     "critical/haze.png",
     "critical/lash.png",
-    "critical/vampirebat.png",
     "critical/shiv.png",
-    "critical/magician.png",
     "critical/hornet.png",
     "critical/kali.png",
     "critical/wraith.png",
@@ -636,11 +664,9 @@
     "gloat/astro.png",
     "gloat/spectre.png",
     "gloat/engineer.png",
-    "gloat/vampirebat.png",
     "gloat/digger.png",
     "gloat/bookworm.png",
     "gloat/shiv.png",
-    "gloat/frank.png",
     "gloat/warden.png",
     "gloat/wraith.png",
     "character-select/astro.png",
