@@ -11,10 +11,11 @@ The source archive supplied for this update contains 38 flattened portrait
 composites. Every existing character-select image in the VPK decompiles to
 120x200. After removing transparent padding and confirmed opaque template
 frames, an image is eligible for an override only when both its width and height
-exceed 120x200. The checked-in override directory contains the 13 eligible
-portraits that are not currently excluded by `pack.json`. These four remain
-behind the existing consent gate and must not be added to a published build
-unless the pack metadata is deliberately updated:
+exceed 120x200. Candidates that do not provide a meaningful visual improvement
+over the VPK artwork are also omitted. The checked-in override directory
+contains the 12 selected portraits that are not currently excluded by
+`pack.json`. These four remain behind the existing consent gate and must not be
+added to a published build unless the pack metadata is deliberately updated:
 
 - `astro.png`
 - `hornet.png`
@@ -23,6 +24,8 @@ unless the pack metadata is deliberately updated:
 
 `astro.png`, `hornet.png`, and `priest.png` otherwise pass the size test.
 `nano.png` remains excluded but also fails the size test.
+`drifter.png` passes the numerical size test but is omitted because its cropped
+source is effectively the same as the existing VPK portrait.
 
 ## PNG normalization
 
@@ -67,7 +70,7 @@ base VPK or destructively editing the existing Art Brawl archive.
 5. Use the highest-priority available number (lower numbers load with higher
    priority), place the overlay in `game/citadel/addons`, and test every hero in
    character select at multiple UI scales.
-6. Decompile the completed overlay with Source2Viewer and verify that all 13
+6. Decompile the completed overlay with Source2Viewer and verify that all 12
    selected replacement paths exist, no unrelated assets are present, alpha is
    intact, and no output exceeds 1080 pixels tall.
 7. Only after that validation, either distribute the overlay alongside Art
