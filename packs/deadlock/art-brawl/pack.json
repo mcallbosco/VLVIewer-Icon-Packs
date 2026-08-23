@@ -4,7 +4,7 @@
   "game": "deadlock",
   "label": "Art Brawl Portraits",
   "familyId": "community",
-  "hidden": true,
+  "hidden": false,
   "description": "A mod that replaces the in-game character portraits to artwork created by more than 100 artists in the Deadlock Art Brawl community.\n\nThis mod was made for Deadlock Art Brawl, a tournament for artists where the losing team draws the winning team's prompt.\n\nWant to participate or contribute to Art Brawl? Join the Discord: https://discord.com/invite/74MJ4KkRep",
   "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).",
   "credits": [
