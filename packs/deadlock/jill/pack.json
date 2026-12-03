@@ -5,7 +5,7 @@
   "label": "Jill",
   "familyId": "community",
   "description": "Jill's portraits.",
-  "license": "No license",
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).",
   "doNotUse": ["minimap"],
   "credits": [
     {
@@ -19,5 +19,5 @@
       "url": "https://gamebanana.com/members/1529951"
     }
   ],
-  "vpk": "jillsdeadlockver3.zip"
+  "vpk": "jill_cns.zip"
 }
