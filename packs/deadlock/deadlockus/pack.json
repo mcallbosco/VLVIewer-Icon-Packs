@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/pack.schema.json",
+  "id": "deadlockus",
+  "game": "deadlock",
+  "label": "DeadLockus V1.0",
+  "familyId": "community",
+  "description": "Deadlock portraits by Lockus, inspired by classic Franco-Belgian comics.",
+  "webpQuality": 85,
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).",
+  "credits": [
+    {
+      "name": "Lockus",
+      "role": "Creator and artist",
+      "url": "https://gamebanana.com/mods/739941"
+    },
+    {
+      "name": "pyrsen",
+      "role": "Playtesting and review",
+      "url": "https://gamebanana.com/members/5207566"
+    },
+    {
+      "name": "Tiag00",
+      "role": "Playtesting and feedback",
+      "url": "https://gamebanana.com/members/6148224"
+    },
+    {
+      "name": "Seajaws",
+      "role": "Playtesting and feedback"
+    }
+  ]
+}
