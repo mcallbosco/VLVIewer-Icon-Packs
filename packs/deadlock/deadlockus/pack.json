@@ -2,7 +2,7 @@
   "$schema": "../../../schemas/pack.schema.json",
   "id": "deadlockus",
   "game": "deadlock",
-  "label": "DeadLockus V1.0",
+  "label": "DeadLockus",
   "familyId": "community",
   "description": "Deadlock portraits by Lockus, inspired by classic Franco-Belgian comics.",
   "webpQuality": 85,
