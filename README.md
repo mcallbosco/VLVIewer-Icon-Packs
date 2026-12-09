@@ -49,6 +49,10 @@ back to the default pack for missing variants. Users on the site choose
 independently which variant maps to the non-hover image and which to the
 hover swap.
 
+To opt a pack into lossy WebP on the website, set `webpQuality` to an integer
+from 1 to 100 in `pack.json`. The website build retains source dimensions and
+transparency. Packs that omit the setting use lossless WebP.
+
 To omit individual extracted files (for example artwork without consent), list
 them as `variant/character.png` in `excludeIcons`. Matching is case-insensitive.
 Missing paths are ignored, so it is safe to list a variant this pack does not

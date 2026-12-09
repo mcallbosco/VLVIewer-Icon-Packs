@@ -26,6 +26,12 @@
       "enum": ["official", "event", "community"]
     },
     "description": { "type": "string", "maxLength": 500 },
+    "webpQuality": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "description": "Optional quality for lossy WebP in the website build. By default the build uses lossless WebP."
+    },
     "license": {
       "type": "string",
       "minLength": 1,
